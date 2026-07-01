@@ -1,0 +1,11 @@
+.hover-up{
+
+transition:.4s;
+
+}
+
+.hover-up:hover{
+
+transform:translateY(-10px);
+
+}

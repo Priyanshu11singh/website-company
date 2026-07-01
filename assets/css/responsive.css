@@ -1,0 +1,285 @@
+/* =============================================================
+   RESPONSIVE STYLES — SISGAIN Landing Page
+   Breakpoints:
+     XL  → default (1200px+)
+     LG  → max-width: 1199px
+     MD  → max-width: 991px   (tablets, collapsed nav)
+     SM  → max-width: 767px   (large phones)
+     XS  → max-width: 575px   (small phones)
+============================================================= */
+
+
+/* ─────────────────────────────────────────
+   MD — Tablet & below  (≤ 991px)
+───────────────────────────────────────── */
+@media (max-width: 991px) {
+
+  /* ── Global ── */
+  .section-title {
+    font-size: 38px;
+  }
+
+  /* ── Navbar ── */
+  .custom-navbar {
+    padding: 15px 0;
+  }
+
+  .navbar-collapse {
+    background: #0F172A;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 12px;
+  }
+
+  .navbar-nav .nav-item {
+    margin: 10px 0;
+  }
+
+  .consultation-btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    padding-top: 130px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .integration-dashboard {
+    margin-top: 60px;
+  }
+
+  /* ── Problem / Challenge ── */
+  .problem-grid {
+    grid-template-columns: 1fr;
+    margin-top: 60px;
+  }
+
+  .challenge-image {
+    text-align: center;
+  }
+
+  .integration-flow {
+    justify-content: center;
+  }
+
+  /* ── Integration Map ── */
+  .integration-map {
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .center-node {
+    position: relative;
+    transform: none;
+    left: auto;
+    top: auto;
+    grid-column: span 2;
+    margin: 0 auto 20px;
+  }
+
+  .node {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    text-align: center;
+  }
+
+  /* ── Process ── */
+  .process-wrapper {
+    display: block;
+  }
+
+  .process-line {
+    display: none;
+  }
+
+  .process-step {
+    width: 100%;
+    margin-bottom: 50px;
+  }
+
+  /* ── Tech Stack ── */
+  .tech-content {
+    padding: 35px;
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 40px;
+  }
+
+  .tech-info {
+    margin-bottom: 40px;
+  }
+
+  /* ── Contact ── */
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-left {
+    margin-bottom: 40px;
+  }
+
+}
+
+
+/* ─────────────────────────────────────────
+   SM — Large phones & below  (≤ 767px)
+───────────────────────────────────────── */
+@media (max-width: 767px) {
+
+  /* ── Global ── */
+  section {
+    padding: 70px 0;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  /* ── Logo Carousel ── */
+  .logo-item {
+    width: 160px;
+    height: 90px;
+    margin: 0 12px;
+  }
+
+  .logo-item img {
+    width: 90px;
+  }
+
+  /* ── Services ── */
+  .services-section {
+    padding: 80px 0;
+  }
+
+  .service-card {
+    padding: 25px;
+  }
+
+  .service-card h4 {
+    font-size: 20px;
+  }
+
+  /* ── CTA Banner ── */
+  .cta-box {
+    padding: 50px 25px;
+  }
+
+  .cta-content h2 {
+    font-size: 34px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .btn-primary-custom,
+  .btn-outline-custom {
+    width: 100%;
+    text-align: center;
+  }
+
+  .cta-features {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+}
+
+
+/* ─────────────────────────────────────────
+   XS — Small phones  (≤ 575px)
+───────────────────────────────────────── */
+@media (max-width: 575px) {
+
+  /* ── Hero ── */
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-btn,
+  .hero-outline {
+    width: 100%;
+  }
+
+  .dashboard-body {
+    grid-template-columns: 1fr;
+  }
+
+  .center-card {
+    grid-column: span 1;
+  }
+
+  /* ── Problem / Challenge ── */
+  .challenge-image h2 {
+    font-size: 36px;
+  }
+
+  .flow-line {
+    display: none;
+  }
+
+  .integration-flow {
+    flex-direction: column;
+  }
+
+  /* ── Integration Map ── */
+  .integration-map {
+    grid-template-columns: 1fr;
+  }
+
+  .center-node {
+    grid-column: span 1;
+    width: 180px;
+    height: 180px;
+  }
+
+  /* ── Tech Stack ── */
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-tabs {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 10px;
+  }
+
+  .tab-btn {
+    white-space: nowrap;
+  }
+
+  /* ── Contact ── */
+  .contact-right {
+    padding: 25px;
+  }
+
+  .contact-left h2 {
+    font-size: 32px;
+  }
+
+}
